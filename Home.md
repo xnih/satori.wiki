@@ -1,5 +1,5 @@
 # FAQ
-## What is different about this tool regarding nmap -O/nmap -A?
+## What is the difference between satori and nmap using the -O or -A options?
 nmap is an active scanner, it has to send packets out to determine the OS. For it to be able to determine the OS, the system has to respond to those packets. If the local FW is enabled on the device nmap is scanning, it will fail to be able to detect the OS running on the device. 
 
 Satori on the other hand is a passive program, it utilizes the packets it sees the system sending out already to determine the OS. Both programs have their specific uses and short comings. Satori ultimately needs to be able to see traffic from a system you're trying to fingerprint or determine the OS on. In some cases, such as SMB or DHCP, it just needs to be on the same segment and then it will see the broadcast packets that the system sends out. In other cases, such as TCP or HTTP it needs to be able to see the traffic that isn't designated to the system running satori, so you'll need to have a span or tap setup and feed that network traffic to satori.
