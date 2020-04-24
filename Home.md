@@ -23,20 +23,4 @@ As of this writing it is:  Fingerprint Editor 1.00.15 (2019.09.22)
 
 ### That program still points at our old chatteronthewire.org site so this doesn't work, how to I fix that?
 
-Modify the FingerprintEditor.def file and change it to to the following to grab the latest files from the github repo:
-SMB Browser Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/browser.xml|browser.xml
-DHCP Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/dhcp.xml|dhcp.xml
-DHCPv6 Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/dhcpv6.xml|dhcpv6.xml
-ICMP Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/icmp.xml|icmp.xml
-MAC Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/mac.xml|mac.xml
-SIP Server Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/sip.xml|sip.xml
-SMB Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/smb.xml|smb.xml
-TCP Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/tcp.xml|tcp.xml
-Web Server Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/web.xml|web.xml
-Web User Agent Fingerprints (Satori)	https://raw.githubusercontent.com/xnih/satori/master/fingerprints/webuseragent.xml|webuseragent.xml
-MAC Address Block Large (MA-L) (IEEE)	http://standards-oui.ieee.org/oui.txt|Vendors.def
-DHCP Options (IANA)	http://www.iana.org/assignments/bootp-dhcp-parameters/bootp-dhcp-parameters.txt|DHCPOptions.def
-DHCPv6 Options (IANA)	http://www.iana.org/assignments/dhcpv6-parameters/dhcpv6-parameters.txt|DHCPv6Options.def
-ICMP Types (IANA)	http://www.iana.org/assignments/icmp-parameters/icmp-parameters.txt|ICMPTypes.def
-Device Types (Devonic)	https://cycocrew.pagesperso-orange.fr/delphi/DeviceTypes.def|DeviceTypes.def
-OS Classes (Devonic)	https://cycocrew.pagesperso-orange.fr/delphi/OSClasses.def|OSClasses.def
+Modify the FingerprintEditor.def file and change it to to the following to grab the latest files from the github repo, replacing the links with:  https://raw.githubusercontent.com/xnih/satori/master/fingerprints/[whatever].xml
