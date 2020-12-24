@@ -16,6 +16,10 @@ At this time no, but if there is enough interest in it, I may add it in the futu
 
 ## How to I edit the config files
 
+https://cycocrew.pagesperso-orange.fr/delphi/applications.html
+Fingerprint Editor 1.00.16 or newer should be used.
+
+### The below is no longer needed as of 2020-11-24 when he updated the program, but left for historic reasons:
 A buddy wrote a program years ago and has kept it fairly up to date over the years.  If you are on windows and don't want to just edit it with notepad++ or something else you can check out his program here:
 https://cycocrew.pagesperso-orange.fr/delphi/applications.html
 
