@@ -16,15 +16,13 @@ At this time no, but if there is enough interest in it, I may add it in the futu
 
 ## How to I edit the config files
 
-https://cycocrew.pagesperso-orange.fr/delphi/applications.html
-Fingerprint Editor 1.00.16 or newer should be used.
-
-### The below is no longer needed as of 2020-11-24 when he updated the program, but left for historic reasons:
 A buddy wrote a program years ago and has kept it fairly up to date over the years.  If you are on windows and don't want to just edit it with notepad++ or something else you can check out his program here:
 https://cycocrew.pagesperso-orange.fr/delphi/applications.html
 
-As of this writing it is:  Fingerprint Editor 1.00.15 (2019.09.22)
+As of this writing it is:  Fingerprint Editor 1.00.16 or newer should be used.
 
 ### That program still points at our old chatteronthewire.org site so this doesn't work, how to I fix that?
+
+This is only needed if you are running 1.00.15 or older, please upgrade to 1.00.16 and then the following is not needed, but is left for historic reasons.
 
 Modify the FingerprintEditor.def file and change it to to the following to grab the latest files from the github repo, replacing the links with:  https://raw.githubusercontent.com/xnih/satori/master/fingerprints/[whatever].xml
